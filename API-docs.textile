@@ -1,3 +1,5 @@
+See: "http://valokuva.org/~mikko/php-zeromq/":http://valokuva.org/~mikko/php-zeromq/ for generated documentation
+
 <pre><code>
 <?php
 
