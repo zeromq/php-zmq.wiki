@@ -1,8 +1,1 @@
 See: "http://valokuva.org/~mikko/php-zmq/":http://valokuva.org/~mikko/php-zmq/ for generated documentation
-
-h3. INI settings
-
-<pre><code>
-zeromq.persist_context   Boolean   PHP_INI_ALL  (Default: On)
-</code></pre>
-Whether or not persistent contexts are allowed. Each unique combination of application and io threads creates a new context which is persisted if this setting is on. This setting must be set On for persistent connections to work.
