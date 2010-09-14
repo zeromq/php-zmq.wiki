@@ -1,3 +1,5 @@
 h2. Welcome to the php-zeromq wiki!
 
 *php-zeromq* is a PHP Extension which aims to simplify using "ZeroMQ":http://www.zeromq.org/start for PHP developers.
+
+[[API Documentation]]
