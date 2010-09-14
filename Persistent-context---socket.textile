@@ -9,4 +9,6 @@ $s1 = new ZeroMQSocket(ZeroMQ::SOCKET_P2P, 'myappsocket');
 $s2 = new ZeroMQSocket(ZeroMQ::SOCKET_REP, 'myappsocket');
 </code></pre>
 
-would create two separate sockets. Only sockets with same type and persistent id are shared between different objects.
+would create two separate sockets. Only sockets with same type and persistent id are shared between different objects. 
+
+Note: It's important to remember that careless use of persistent sockets can exhaust available file-handles on the machine.
