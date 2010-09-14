@@ -5,8 +5,8 @@ ZeroMQ socket takes optional second parameter for the constructor called 'persis
 Sockets are stored using persistent list key 'zeromq_socket:[%d]-[%s]' where %d is the socket type and %s is the persistent_id. Therefore the following code:
 
 <pre><code>
-$s1 = new ZeroMQSocket(ZeroMQ::SOCKET_P2P, 'myappsocket');
-$s2 = new ZeroMQSocket(ZeroMQ::SOCKET_REP, 'myappsocket');
+$s1 = new ZeroMQ(ZeroMQ::SOCKET_P2P, 'myappsocket');
+$s2 = new ZeroMQ(ZeroMQ::SOCKET_REP, 'myappsocket');
 </code></pre>
 
 would create two separate sockets. Only sockets with same type and persistent id are shared between different objects. 
