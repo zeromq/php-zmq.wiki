@@ -1,1 +1,3 @@
 See: "http://valokuva.org/~mikko/php-zmq/":http://valokuva.org/~mikko/php-zmq/ for generated documentation
+
+The documentation can also be found "here":http://php.zero.mq/ ...
