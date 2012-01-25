@@ -1,3 +1,3 @@
 h2. Welcome to the ZMQ for PHP wiki!
 
-*ZMQ for PHP* is a PHP Extension which aims to simplify using "0MQ":http://www.zeromq.org/start for PHP developers.
+*ZMQ for PHP* is a PHP Extension which aims to simplify using "0MQ":http://www.zeromq.org/ for PHP developers.
