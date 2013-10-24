@@ -2,4 +2,4 @@ h2. Welcome to the ZMQ for PHP wiki!
 
 *ZMQ for PHP* is a PHP Extension which aims to simplify using "0MQ":http://www.zeromq.org/ for PHP developers.
 
-Windows binaries are available via PECL: [http://windows.php.net/downloads/pecl/releases/zmq/]
+Windows binaries are available via "http://windows.php.net/downloads/pecl/releases/zmq/":http://windows.php.net/downloads/pecl/releases/zmq/
