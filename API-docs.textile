@@ -1,1 +1,1 @@
-See: "http://php.zero.mq/":http://php.zero.mq/ for generated documentation
+See: "http://php.net/zmq":http://php.net/zmq for generated documentation
